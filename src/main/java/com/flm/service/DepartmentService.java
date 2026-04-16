@@ -26,7 +26,7 @@ public class DepartmentService {
 	public Department getDepartment(Long id) throws DepartmentNotFoundException {
 		Optional<Department> optDept = departmentRepository.findById(id);
 		if(optDept.isPresent()) return optDept.get();
-		throw new DepartmentNotFoundException("Department is not found");// testing git
+		throw new DepartmentNotFoundException("Department is not found");// testing git branch1
 	}
 
 }
